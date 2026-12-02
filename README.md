@@ -1,8 +1,8 @@
 # EMBERMOON — the last moon of Novaris
 
 [![make.fun · best-arcade-game-20261201-2000](https://make.fun/badge/best-arcade-game-20261201-2000.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
-[![rank](https://make.fun/ydhikaaa/best-arcade-game-20261201-2000/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
-[![reward](https://make.fun/ydhikaaa/best-arcade-game-20261201-2000/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![rank](https://make.fun/badge/best-arcade-game-20261201-2000/ydhikaaa/best-arcade-game-20261201-2000/rank.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
+[![reward](https://make.fun/badge/best-arcade-game-20261201-2000/ydhikaaa/best-arcade-game-20261201-2000/reward.svg)](https://make.fun/bounty/best-arcade-game-20261201-2000?utm_source=github&utm_medium=readme&utm_campaign=best-arcade-game-20261201-2000)
 
 An original arcade game for make.fun's **Make the best arcade game** bounty. You are Ember, the last guardian moon of the planet Novaris. Comets rain out of the dark on every wave — ride your orbit rings, smash them out of the sky with your own hull, and keep the planet's shield alive. The catch that makes it a game: **the later you save it, the more it pays.** A comet smashed far out is worth scraps; the same comet smashed inside the dashed red ring, a breath from impact, pays **CORE SAVE x5**. Dive late for glory, chain your smashes for bonuses, chase the fast gold sprinters — and never, ever touch a violet shard. Shards crack the moon and cost shield, exactly like letting a comet through.
 
