@@ -1,0 +1,22 @@
+/* EMBERMOON's page frame: the cabinet is exactly the canvas, centred on a
+   near-black page so nothing competes with the game's own colours. */
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #04060f;
+  height: 100%;
+}
+
+body {
+  display: grid;
+  place-items: center;
+  min-height: 100vh;
+}
+
+canvas {
+  display: block;
+  width: 960px;
+  height: 720px;
+  box-shadow: 0 0 64px rgba(64, 224, 190, 0.14);
+}
